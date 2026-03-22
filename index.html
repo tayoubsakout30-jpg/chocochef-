@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChocoChef</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<header>
+  <div class="logo">
+    <img src="chocochef.png">
+  </div>
+  <h1>ChocoChef</h1>
+</header>
+
+<div id="products" class="grid">
+
+  <div class="card">
+    <h2>عجينة الطلي</h2>
+    <div class="row"><span>كغ 2 اختر الكمية</span><input id="spread_2" type="number" min="0"></div>
+    <div class="row"><span>كغ 3 اختر الكمية </span><input id="spread_3" type="number" min="0"></div>
+    <div class="row"><span>كغ 10 اختر الكمية</span><input id="spread_10" type="number" min="0"></div>
+  </div>
+
+  <div class="card">
+    <h2> ابيبيت (اقراص الشوكولاتة)</h2>
+    <div class="row"><span>بالحليب اختر الكمية</span><input id="pipit_milk" type="number" min="0"></div>
+    <div class="row"><span>سوداء اختر الكمية</span><input id="pipit_dark" type="number" min="0"></div>
+    <div class="row"><span>بيضاء اختر الكمية</span><input id="pipit_white" type="number" min="0"></div>
+  </div>
+
+</div>
+
+<div style="text-align:center">
+<button onclick="goToOrder()">متابعة الطلب</button>
+</div>
+
+<div id="orderPage" class="hidden">
+
+  <div class="section">ملخص الطلب</div>
+  <div id="summary" class="summary"></div>
+
+  <div class="section">معلومات الزبون</div>
+  <div class="form">
+    <input id="name" placeholder="الاسم">
+    <input id="surname" placeholder="اللقب">
+    <input id="phone" placeholder="رقم الهاتف">
+  </div>
+
+  <div style="text-align:center">
+    <button onclick="sendOrder()">تأكيد الطلب</button>
+  </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
